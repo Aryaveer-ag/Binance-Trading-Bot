@@ -1,0 +1,13 @@
+# Binance Futures Trading Bot - Python Dependencies
+
+# Binance API wrapper
+python-binance==1.0.19
+
+# Environment variable management (optional but recommended)
+python-dotenv==1.0.0
+
+# HTTP requests library (used by python-binance)
+requests==2.31.0
+
+# Cryptography for API signing (used by python-binance)
+cryptography==41.0.7
